@@ -86,11 +86,7 @@ export default function Calculator() {
     <main className="mx-auto flex min-h-screen w-full max-w-3xl flex-col gap-7 px-5 py-10 sm:py-16">
       {/* Header */}
       <header className="flex flex-col items-center text-center">
-        <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-white/60">
-          <span className="inline-block h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" />
-          deterministic · offline · zero API keys
-        </div>
-        <h1 className="text-5xl font-black tracking-tight sm:text-6xl">
+        <h1 className="mt-2 text-5xl font-black tracking-tight sm:text-6xl">
           <span className="gradient-text">360°</span>
         </h1>
         <p className="mt-2 max-w-md text-balance text-sm text-white/55 sm:text-base">
@@ -263,10 +259,6 @@ export default function Calculator() {
         </div>
       </section>
 
-      <footer className="pb-4 pt-2 text-center text-xs text-white/25">
-        Built with a hand-rolled dimensional-analysis engine · {EXAMPLE_GROUPS.reduce((n, g) => n + g.items.length, 0)}+
-        examples · Next.js on Vercel
-      </footer>
     </main>
   );
 }
